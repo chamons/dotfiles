@@ -35,9 +35,16 @@
     conflictstyle = diff3
 [diff]
     colorMoved = default
-[url "ssh://git@github.com/"]
-	insteadOf = https://github.com/
+	tool = bc
 [url "https://github.com/rust-lang/crates.io-index"]
-  insteadOf = https://github.com/rust-lang/crates.io-index
+	insteadOf = https://github.com/rust-lang/crates.io-index
 [url "https://github.com/RustSec/advisory-db"]
   insteadOf = https://github.com/RustSec/advisory-db
+[url "https://github.com/jwilm/h2.git"]
+  insteadOf = https://github.com/jwilm/h2.git
+[url "https://github.com/chantra/hyperx"]
+  insteadOf = https://github.com/chantra/hyperx
+[difftool "bc"]
+	trustExitCode = true
+[branch]
+	sort = -committerdate
