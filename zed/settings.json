@@ -1,0 +1,85 @@
+{
+  "default_open_behavior": "new_window",
+  "on_new_window": "empty_tab",
+  "languages": {
+    "Rust": {
+      "inlay_hints": {
+        "show_value_hints": false,
+        "enabled": false
+      }
+    }
+  },
+  "diff_view_style": "split",
+  "accessible_mode": false,
+  "proxy": "",
+  "cli_default_open_behavior": "new_window",
+  "theme": {
+    "mode": "system",
+    "light": "Ayu Light",
+    "dark": "Ayu Dark",
+  },
+  "outline_panel": {
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "dock": "left",
+  },
+  "agent": {
+    "threads_sidebar": {
+      "auto_open": false
+    },
+    "show_merge_conflict_indicator": false,
+    "tool_permissions": {
+      "tools": {
+        "terminal": {
+          "default": "allow",
+          "always_allow": [
+            {
+              "pattern": "^grep\\b"
+            },
+            {
+              "pattern": "^git\\b"
+            }
+          ],
+        },
+      },
+    },
+    "default_model": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "enable_thinking": true,
+      "effort": "high",
+    },
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "git_panel": {
+    "dock": "left",
+  },
+  "project_panel": {
+    "dock": "left",
+    "hide_hidden": false,
+  },
+  "disable_ai": false,
+  "git": {
+    "git_gutter": "hide",
+    "enable_diff": true,
+    "inline_blame": {
+      "enabled": false,
+    },
+  },
+  "scrollbar": {
+    "git_diff": false,
+  },
+  "vim_mode": true,
+  "ui_font_size": 16,
+  "buffer_font_size": 16,
+  "buffer_font_features": {
+    "calt": false,
+  },
+  "edit_predictions_disabled_in": ["comment", "string"],
+  "edit_predictions": {
+    "provider": "none"
+  }
+}
